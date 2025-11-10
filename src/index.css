@@ -1,0 +1,169 @@
+/* --- Tailwind Directives --- */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* --- Global Styles --- */
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color-scheme: light;
+  color: #000;
+  background-color: #fff;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* --- Full-Screen Setup --- */
+html,
+body,
+#root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(to bottom right, #d1f1f3, #e8f6f9) !important; /* 🌿 Soft mint gradient */
+  overflow-x: hidden;
+}
+
+/* --- Body --- */
+body {
+  display: block;
+  min-width: 320px;
+  min-height: 100vh;
+  color: #000;
+  background-color: transparent;
+}
+
+/* --- Links --- */
+a {
+  font-weight: 500;
+  color: #4F46E5; /* Indigo */
+  text-decoration: none;
+}
+a:hover {
+  color: #3730A3;
+}
+
+/* --- Headings --- */
+h1, h2, h3, h4, h5, h6 {
+  color: #111827; /* Slate black */
+}
+
+/* --- Paragraphs --- */
+p {
+  color: #374151;
+}
+
+/* --- Buttons (Global Default) --- */
+button {
+  display: block;
+  border-radius: 8px;
+  border: none;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: #4F46E5; /* Indigo */
+  color: white;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+button:hover {
+  background-color: #3730A3;
+  transform: scale(1.05);
+  box-shadow: 0px 4px 12px rgba(79, 70, 229, 0.3);
+}
+button:focus,
+button:focus-visible {
+  outline: 3px solid rgba(79, 70, 229, 0.3);
+}
+
+/* --- Indigo Button Variant --- */
+.indigo-btn {
+  background-color: #4F46E5;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+.indigo-btn:hover {
+  background-color: #3730A3;
+  transform: scale(1.05);
+  box-shadow: 0px 4px 12px rgba(79, 70, 229, 0.3);
+}
+.indigo-btn:focus,
+.indigo-btn:focus-visible {
+  outline: 3px solid rgba(79, 70, 229, 0.4);
+}
+
+/* --- Glass Box (Cards / Panels) --- */
+.glass-box {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  border-radius: 12px;
+  padding: 1.5rem;
+  color: #000;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.glass-box:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+}
+
+/* --- Input Fields --- */
+input {
+  background-color: #ffffff !important;
+  color: #000000 !important;
+  border: 1px solid #ccc !important;
+  border-radius: 6px !important;
+  padding: 8px 10px !important;
+  transition: all 0.2s ease-in-out;
+}
+input::placeholder {
+  color: #888888 !important;
+}
+input:focus {
+  outline: none !important;
+  border-color: #4F46E5 !important;
+  box-shadow: 0 0 6px rgba(79, 70, 229, 0.3);
+}
+
+/* --- Footer --- */
+footer {
+  text-align: center;
+  color: #4B5563;
+  font-size: 0.9rem;
+  letter-spacing: 0.3px;
+  padding-bottom: 1rem;
+}
+
+/* --- Top Right Buttons (Optional) --- */
+.top-right-buttons {
+  position: fixed !important;
+  top: 1.2rem;
+  right: 2rem;
+  display: flex;
+  gap: 1rem;
+  z-index: 9999;
+}
+
+.top-right-buttons button {
+  transition: all 0.3s ease-in-out;
+  background: linear-gradient(90deg, #4F46E5, #6366F1);
+  color: #fff;
+}
+.top-right-buttons button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(90deg, #3730A3, #4F46E5);
+  box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.3);
+}
